@@ -4,6 +4,12 @@ All notable changes to this fork will be documented in this file.
 
 ## [Unreleased]
 
+### 🔧 Compatibility
+- Fixed NVR camera device linking for Home Assistant 2026.9+ by using `via_device_id`.
+- Registered snapshot entities under the `image` domain.
+- Fixed config-entry migration to update versions through Home Assistant's config-entry API.
+- Raised the minimum supported Home Assistant version to 2026.8 for the device-registry API.
+
 ### 🔄 From Original Repository
 This fork is based on [maciej-or/hikvision_next](https://github.com/maciej-or/hikvision_next) (last updated ~2023)
 PTZ Support by [zyloid](https://github.com/zyloid/hikvision_next)

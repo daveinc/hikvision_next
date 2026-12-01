@@ -64,6 +64,8 @@ async def test_async_setup_entry_nvr(hass: HomeAssistant, init_integration: Mock
     assert device_info.manufacturer == "Hikvision"
     assert device_info.model == "DS-7608NXI-I2/8P/S"
     assert device_info.name == "nvr"
+    assert device.root_device_id
+    assert device.hass_device_info(device.cameras[0].id)["via_device_id"] == device.root_device_id
     assert capabilities.output_ports == 1
     assert device.protocols.rtsp_port == "10554"
     assert device_info.serial_no == "DS-7608NXI-I0/0P/S0000000000CCRRJ00000000WCVU"

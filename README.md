@@ -153,10 +153,7 @@ The original integration was ignoring the `eventState` field and relying on slow
 
 ## 🐛 Known Issues from Original
 
-These are **still present** (not fixed in this fork yet):
-
-- Camera stream entities may not appear (reported in [home-assistant/core#xxxxx](https://github.com/home-assistant/core/issues))
-- [Add any other known issues you're aware of]
+The fork now includes the Home Assistant 2026.9 device-registry and snapshot-domain compatibility fixes. Device-specific ISAPI and stream issues may still depend on the camera or NVR firmware.
 
 ---
 
